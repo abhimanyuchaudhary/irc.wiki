@@ -1,5 +1,5 @@
 Welcome to the irc wiki!
-</br>
+<br>
 We'll update this shit soon.
 
 Link to resources:
